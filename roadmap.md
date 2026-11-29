@@ -330,3 +330,8 @@
 - [x] Verified current main 1d77a914 (#635), successful Deploy #717, ACTIVE Appspot runtime, SELECT order, and shared membership helpers.
 - [x] Owner cleared verify-first item 3 empirically: same Appspot runtime successfully performed Hint lookups (8 provisioned in a recent tick; 33 discovery docs total). Diagnostic IAM-read 403 is not runtime denial.
 - [x] Draft PR #637 (Closes #636), fix/provision-roster-hint-gate, head b8c8ceaa040293480c1ce46bb1e0326aae1610b7; four scoped files, 121 local tests, all 13 hosted runs green incl full real claim-hydration-gate46090219873 and social/roster gates. Published bytes and unchanged historical docs verified; diff/review delivered. No merge/deploy/arming/sends; all operational holds remain.
+
+## Call recordings: 6-year retention + transcripts
+- [ ] Check first RingCentral sync/recordings after #640 deploys green; measure volume (waits on deploy)
+- [ ] Owner: set recordings Storage deletion rule to 6 years (2,190 days)
+- [ ] Transcription function + 6-year transcript cleanup, tests, contract, draft PR (waits on owner issue number)

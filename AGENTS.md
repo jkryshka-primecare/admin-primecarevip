@@ -17,3 +17,4 @@
 - Grok Bot replacement: ops data lives in Firestore `ops_*` (admin-read, client-write-denied) and routines run as scheduled Firebase functions in the portal repo; Prime Care OS reads via `firestore-bridge`. Why: Firebase is the chosen source of truth and this app has no managed scheduler.
 - Grok routines cut over one at a time after a 2-week shadow run; Grok routine is paused, not deleted. Why: safe rollback.
 - Member sends require approval except the after-hours acknowledgment, which auto-sends only within versioned triage rules; Elation writes are pended/unsigned only. Why: owner decision; providers sign everything.
+- Call recordings and their transcripts are retained 6 years; transcripts live in admin-read Firestore `ops_call_transcripts` with a deleteAfter field for cleanup. Why: owner chose medical-record retention timing.
