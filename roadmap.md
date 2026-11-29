@@ -1,5 +1,14 @@
 # Roadmap
 
+## Nov 29 — Grok Bot migration (approved plan: .lovable/plan/grok-bot-migration-*.md)
+- [ ] Phase 0: DEA renewal (~Dec 1) is NOT covered here — no licences are loaded in HR certifications. Owner to send manually now and/or load licences in HR.
+- [ ] Phase 0: owner fixes/notes stale overnight file (last Nov 27) and exports exact Grok run times + prompts + triage protocol text.
+- [x] Phase 1 task 4: routine inventory with keep/merge/retire — docs/ops-migration/routine-inventory.md.
+- [ ] Phase 1 task 5: RingCentral connection — WAITING on lkieffer@primecarevip.com to register a RingCentral app (JWT, scopes incl. SMS) and share client ID/secret; mail info@/care@ next.
+- [ ] Phase 1 task 6-8: Firestore ops_* layout, rules, sync functions and backstop in prime-care-vip-app-v2 — needs owner-created issue numbers for PRs.
+- [ ] Phase 1 task 9: Operations area in Prime Care OS (after ops_* exists).
+- [ ] Phases 2-6 per plan, each routine shadowed 2 weeks before Grok pause.
+
 ## Nov 23 — pipeline A code; discovery B revised design
 - [x] Nov23 16:40 UTC: finalize A for owner diff review; B design approved as-is, no pending collection. Investigate paging-truncation loss before B implementation; narrow exact-ID overflow proposal only if real loss is proven. B waits for A merge, then its own issue/branch/PR review. Cynthia remains separate previewed owner-approved bootstrap.
 - [x] Workstream A implemented in draft PR #626, head dbc89eb1facee5475fdfe1a501a27df44df42de3. 52 local tests, syntax and hosted allowed-diff pass; full actual hosted claim-hydration/social and all checks green. Diff/evidence delivered. No merge/deploy/arming.
