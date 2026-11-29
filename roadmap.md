@@ -5,7 +5,8 @@
 - [ ] Phase 0: owner fixes/notes stale overnight file (last Nov 27) and exports exact Grok run times + prompts + triage protocol text.
 - [x] Phase 1 task 4: routine inventory with keep/merge/retire — docs/ops-migration/routine-inventory.md.
 - [x] Phase 1 task 5: 3 RingCentral apps saved as Cloud secrets and verified read-only (all sign in as ext 103). App1 + App3: calls, recordings, messages/fax/voicemail, SMS, team chat (identical scopes). App2: account/extension edit (for weekend ring order).
-- [ ] Copy RingCentral credentials into Google Secret Manager for the Firebase functions (owner step), using App1 (owner chose Nov 29; App3 unused). Mail info@/care@ next.
+- [x] RingCentral secrets already exist in Google Secret Manager since Sep 23 (Grok's): RINGCENTRAL_CLIENT_ID, _CLIENT_SECRET (v3), _JWT_TOKEN, _FROM_NUMBER, _FROM_EXTENSION, _WEBHOOK_VERIFICATION_TOKEN. Reuse by these names; nothing created Nov 29. Using App1.
+- [ ] Owner confirms Appspot service account can read those six secrets. Mail info@/care@ next.
 - [ ] Phase 1 task 6-8: Firestore ops_* layout, rules, sync functions and backstop in prime-care-vip-app-v2 — needs owner-created issue numbers for PRs.
 - [ ] Phase 1 task 9: Operations area in Prime Care OS (after ops_* exists).
 - [ ] Phases 2-6 per plan, each routine shadowed 2 weeks before Grok pause.
