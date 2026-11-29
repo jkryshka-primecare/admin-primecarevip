@@ -332,6 +332,7 @@
 - [x] Draft PR #637 (Closes #636), fix/provision-roster-hint-gate, head b8c8ceaa040293480c1ce46bb1e0326aae1610b7; four scoped files, 121 local tests, all 13 hosted runs green incl full real claim-hydration-gate46090219873 and social/roster gates. Published bytes and unchanged historical docs verified; diff/review delivered. No merge/deploy/arming/sends; all operational holds remain.
 
 ## Call recordings: 6-year retention + transcripts
-- [ ] Check first RingCentral sync/recordings after #640 deploys green; measure volume (waits on deploy)
+- [x] First RingCentral sync/recordings checked: 28 saved, 0 failed, ~18 MB/day
 - [ ] Owner: set recordings Storage deletion rule to 6 years (2,190 days)
-- [ ] Transcription function + 6-year transcript cleanup, tests, contract, draft PR (waits on owner issue number)
+- [x] Transcription + 6-year cleanup: issue #641, draft PR #642 (off by default)
+- [ ] Owner: grant appspot SA roles/aiplatform.user; review/merge #642; separate arming PR TRANSCRIPTION_ENABLED=true
