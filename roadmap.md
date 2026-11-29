@@ -336,4 +336,6 @@
 - [x] Recordings Storage deletion rule set to 2,190 days on ops-recordings/ (owner, Nov 29)
 - [x] Transcription + 6-year cleanup: issue #641, draft PR #642 (off by default)
 - [x] appspot SA granted roles/aiplatform.user
-- [ ] Owner: review/merge #642; then separate arming PR TRANSCRIPTION_ENABLED=true
+- [x] #642 merged; independently verified production deployment #721 success on 3c332752071c516dc5fef635458e1a64eddb762c.
+- [x] Separate draft activation PR #643 on chore/arm-call-transcription; verified diff adds only TRANSCRIPTION_ENABLED=true. No merge/deploy/production activation by agent.
+- [ ] Owner: review/merge #643 and wait for green deployment; live transcription verification waits on activation.
