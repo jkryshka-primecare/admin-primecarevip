@@ -333,6 +333,7 @@
 
 ## Call recordings: 6-year retention + transcripts
 - [x] First RingCentral sync/recordings checked: 28 saved, 0 failed, ~18 MB/day
-- [ ] Owner: set recordings Storage deletion rule to 6 years (2,190 days)
+- [x] Recordings Storage deletion rule set to 2,190 days on ops-recordings/ (owner, Nov 29)
 - [x] Transcription + 6-year cleanup: issue #641, draft PR #642 (off by default)
-- [ ] Owner: grant appspot SA roles/aiplatform.user; review/merge #642; separate arming PR TRANSCRIPTION_ENABLED=true
+- [x] appspot SA granted roles/aiplatform.user
+- [ ] Owner: review/merge #642; then separate arming PR TRANSCRIPTION_ENABLED=true
