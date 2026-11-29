@@ -4,7 +4,8 @@
 - [ ] Phase 0: DEA renewal (~Dec 1) is NOT covered here — no licences are loaded in HR certifications. Owner to send manually now and/or load licences in HR.
 - [ ] Phase 0: owner fixes/notes stale overnight file (last Nov 27) and exports exact Grok run times + prompts + triage protocol text.
 - [x] Phase 1 task 4: routine inventory with keep/merge/retire — docs/ops-migration/routine-inventory.md.
-- [ ] Phase 1 task 5: RingCentral connection — WAITING on lkieffer@primecarevip.com to register a RingCentral app (JWT, scopes incl. SMS) and share client ID/secret; mail info@/care@ next.
+- [x] Phase 1 task 5: 3 RingCentral apps saved as Cloud secrets and verified read-only (all sign in as ext 103). App1 + App3: calls, recordings, messages/fax/voicemail, SMS, team chat (identical scopes). App2: account/extension edit (for weekend ring order).
+- [ ] Copy RingCentral credentials into Google Secret Manager for the Firebase functions (owner step), and confirm whether App1 or App3 is the one Grok uses. Mail info@/care@ next.
 - [ ] Phase 1 task 6-8: Firestore ops_* layout, rules, sync functions and backstop in prime-care-vip-app-v2 — needs owner-created issue numbers for PRs.
 - [ ] Phase 1 task 9: Operations area in Prime Care OS (after ops_* exists).
 - [ ] Phases 2-6 per plan, each routine shadowed 2 weeks before Grok pause.
