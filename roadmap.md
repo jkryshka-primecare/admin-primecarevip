@@ -8,7 +8,8 @@
 - [x] RingCentral secrets already exist in Google Secret Manager since Sep 23 (Grok's): RINGCENTRAL_CLIENT_ID, _CLIENT_SECRET (v3), _JWT_TOKEN, _FROM_NUMBER, _FROM_EXTENSION, _WEBHOOK_VERIFICATION_TOKEN. Reuse by these names; nothing created Nov 29. Using App1.
 - [x] Appspot service account granted read on all six RingCentral secrets (Nov 29).
 - [x] Issue #639 created for RingCentral calls/texts → Firestore sync.
-- [ ] Build #639 on its own branch, draft PR, no merge/deploy. Mail info@/care@ next.
+- [x] #639 built (calls, texts, voicemail/fax details + call recordings; fax pages deferred): draft PR #640, head 190c350b, all 15 checks green. Awaiting owner review/merge.
+- [ ] Owner: after merge, apply 365-day lifecycle delete on ops-recordings/ and check first live day volume. Mail info@/care@ next.
 - [ ] Phase 1 task 6-8: Firestore ops_* layout, rules, sync functions and backstop in prime-care-vip-app-v2 — needs owner-created issue numbers for PRs.
 - [ ] Phase 1 task 9: Operations area in Prime Care OS (after ops_* exists).
 - [ ] Phases 2-6 per plan, each routine shadowed 2 weeks before Grok pause.
