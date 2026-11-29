@@ -86,7 +86,7 @@ Week 5+  Triage/drafts (14-20), then specialty bots, then new ideas
 - Decisions to record in AGENTS.md as they are made (Firebase as ops store, approval-only sends, per-routine shadow cutover).
 
 ## Open questions for the owner
-- Which RingCentral account/admin will authorise the connection, and do we need SMS sending or read-only first?
-- Is the after-hours acknowledgment text allowed to auto-send, or draft-only?
-- When should Elation write-back (Rx drafts, fax filing, phone notes) be unparked?
-- Is there a BAA covering AI processing of member messages?
+- Answered: lkieffer@primecarevip.com is the RingCentral admin and authorises the connection; SMS sending is required (connection needs send-SMS scope, not read-only).
+- Answered: after-hours acknowledgment auto-sends. Today Grok writes replies from our triage protocols; after the move a Firebase triage function takes over: the triage protocol is stored as versioned rules in Firestore, the built-in AI service classifies each message and picks/fills the approved template, a rules check blocks anything outside the protocol (those go to staff as drafts), and every send is logged. It runs in shadow beside Grok before it is allowed to send.
+- Answered: Elation write-back is unparked now and moves over by cutover. It never files or signs anything; it only creates pended/unsigned notes and Rx drafts for a provider to sign.
+- Answered: yes, a BAA covers AI processing of member messages.
