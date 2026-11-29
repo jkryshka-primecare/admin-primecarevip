@@ -338,4 +338,5 @@
 - [x] appspot SA granted roles/aiplatform.user
 - [x] #642 merged; independently verified production deployment #721 success on 3c332752071c516dc5fef635458e1a64eddb762c.
 - [x] Separate draft activation PR #643 on chore/arm-call-transcription; verified diff adds only TRANSCRIPTION_ENABLED=true. No merge/deploy/production activation by agent.
-- [ ] Owner: review/merge #643 and wait for green deployment; live transcription verification waits on activation.
+- [x] #643 squash-merged; independently verified production deployment #722 success on 78a025a22b00ece995a84b02361fe6d4b766e858.
+- [ ] Transcription activation blocked: live function and Cloud Run both omit TRANSCRIPTION_ENABLED; zero transcript docs at read-only check (Nov 29 23:52 UTC). Deploy workflow writes functions/.env.prive-care-vip explicitly (lines 116–140), omitting this flag; .env.production addition did not reach runtime. Needs separately reviewed deployment-wiring fix, then real transcript verification. No production changes/manual invocation performed.
