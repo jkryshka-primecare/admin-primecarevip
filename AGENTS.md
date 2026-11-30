@@ -19,3 +19,4 @@
 - Member sends require approval except the after-hours acknowledgment, which auto-sends only within versioned triage rules; Elation writes are pended/unsigned only. Why: owner decision; providers sign everything.
 - Call recordings and their transcripts are retained 6 years; transcripts live in admin-read Firestore `ops_call_transcripts` with a deleteAfter field for cleanup. Why: owner chose medical-record retention timing.
 - The Admin → Automations list is static reference data in `src/lib/automations.ts` (counts tested in `src/test/automations.test.ts`); update it whenever a routine changes migration stage. Why: one place staff read automation status until live run health exists.
+- Ops mail (info@/care@) reaches Firestore via Workspace domain-wide delegation, gmail.readonly only, signed with IAM signJwt (no key file); sync is off until MAIL_SYNC_ENABLED=true. Why: owner chose one admin grant; read-only and keyless limits risk.
