@@ -1,16 +1,9 @@
-import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import type { Session, User } from "@supabase/supabase-js";
 import { supabase } from "@/integrations/supabase/client";
+import { AuthContext, type AppRole, type AuthContextValue } from "@/hooks/authContext";
 
-export type AppRole =
-  | "super_admin"
-  | "admin"
-  | "pharmacy"
-  | "clinical"
-  | "hr"
-  | "billing"
-  | "staff"
-  | "pending";
+export type { AppRole } from "@/hooks/authContext";
 
 /**
  * Roles that are allowed to view PHI dashboards (matches the server-side
@@ -18,22 +11,6 @@ export type AppRole =
  * HR and the generic "staff" role intentionally do NOT count here.
  */
 const PHI_ROLES: AppRole[] = ["super_admin", "admin", "clinical", "pharmacy", "billing"];
-
-type AuthContextValue = {
-  session: Session | null;
-  user: User | null;
-  roles: AppRole[];
-  isStaff: boolean;          // can hit PHI edge functions
-  isAdmin: boolean;          // admin or super_admin
-  isSuperAdmin: boolean;
-  hasAnyRole: (allowed: AppRole[]) => boolean;
-  phiAcknowledgedAt: string | null;
-  loading: boolean;
-  signOut: () => Promise<void>;
-  refreshProfile: () => Promise<void>;
-};
-
-const AuthContext = createContext<AuthContextValue | undefined>(undefined);
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
