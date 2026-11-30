@@ -3,7 +3,8 @@
 ## Nov 29 — Grok Bot migration (approved plan: .lovable/plan/grok-bot-migration-*.md)
 - [x] Phase 0: DEA renewal done by owner Nov 29.
 - [x] Grok run times recorded in docs/ops-migration/routine-inventory.md.
-- [ ] Owner: Grok cut-off times (Callback watch, After-hours check, Refill check, Provider Route sync, End of Day Report), plain-text instructions, triage protocol text, stale overnight file (last Nov 27).
+- [x] Admin → Automations tab lists all routines with full times.
+- [ ] Owner: plain-text instructions, triage protocol text, stale overnight file (last Nov 27).
 - [ ] Next build: info@/care@ mail sync (needs owner OK + issue #645), then health check, Operations area, first shadowed briefs.
 - [x] Phase 1 task 4: routine inventory with keep/merge/retire — docs/ops-migration/routine-inventory.md.
 - [x] Phase 1 task 5: 3 RingCentral apps saved as Cloud secrets and verified read-only (all sign in as ext 103). App1 + App3: calls, recordings, messages/fax/voicemail, SMS, team chat (identical scopes). App2: account/extension edit (for weekend ring order).

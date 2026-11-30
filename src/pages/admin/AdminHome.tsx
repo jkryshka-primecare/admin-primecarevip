@@ -10,6 +10,7 @@ import BackfillRunner from "@/components/admin/BackfillRunner";
 import ArtifactSweepRunner from "@/components/admin/ArtifactSweepRunner";
 import AutoResumeDriver from "@/components/admin/AutoResumeDriver";
 import GuardianLinkLoader from "@/components/admin/GuardianLinkLoader";
+import AutomationsPanel from "@/components/admin/AutomationsPanel";
 import GoLiveChecklist from "@/components/admin/GoLiveChecklist";
 import MemberBillingPanel from "@/components/firestore/MemberBillingPanel";
 import MemberAppExplorer from "@/components/firestore/MemberAppExplorer";
@@ -18,6 +19,7 @@ import { cn } from "@/lib/utils";
 const tabs = [
   { id: "users", label: "Users & Invitations" },
   { id: "integrations", label: "Integrations" },
+  { id: "automations", label: "Automations" },
   { id: "member-billing", label: "Member Billing" },
   { id: "member-data", label: "Member App Data" },
   { id: "artifacts", label: "Artifact Coverage" },
@@ -65,6 +67,7 @@ export default function AdminHome() {
 
         {tab === "users" && <UsersAdmin />}
         {tab === "integrations" && <IntegrationsAdmin />}
+        {tab === "automations" && <AutomationsPanel />}
         {tab === "member-billing" && <MemberBillingPanel />}
         {tab === "member-data" && <MemberAppExplorer />}
         {tab === "artifacts" && <ArtifactCoveragePanel />}

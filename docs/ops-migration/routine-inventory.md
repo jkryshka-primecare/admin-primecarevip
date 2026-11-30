@@ -2,7 +2,7 @@
 
 Source: "Prime Care VIP Bot Automations — Grok Bot" report, Nov 29 2026. 36 routines (24 active, 12 paused) + on-demand bots.
 Decision key: KEEP = rebuild; MERGE = fold into named routine; RETIRE = duplicate/old, pause in Grok, do not rebuild; EXISTS = already in Prime Care OS.
-Schedules from Grok landscape report (Nov 29 2026, 7:30 PM ET), all America/New_York. Firebase rebuilds match these times during shadow. Grok now counts 38 routines (Brief sections prep and Provider morning briefs split; folded into #4 here). Instruction source: only Percy's 3 are from saved prompts; others reconstructed by Grok — treat as approximate. Still needed from Grok: cut-off times (#6, #8, #22, #24, #26) and plain-text instructions. Phase = migration plan phase.
+Schedules from Grok landscape report (Nov 29 2026, 7:30 PM ET), all America/New_York. Firebase rebuilds match these times during shadow. Grok now counts 38 routines (Brief sections prep and Provider morning briefs split; folded into #4 here). Instruction source: only Percy's 3 are from saved prompts; others reconstructed by Grok — treat as approximate. All times now complete (half-size report). Still needed from Grok: plain-text instructions. Live staff view: Admin → Automations. Phase = migration plan phase.
 
 | # | Routine | Grok bot | Needs | Decision | Phase | Grok schedule (ET) | Instruction source |
 |---|---|---|---|---|---|---|---|
@@ -11,9 +11,9 @@ Schedules from Grok landscape report (Nov 29 2026, 7:30 PM ET), all America/New_
 | 3 | Early chat brief | Morning Brief | Elation, RingCentral, mail | KEEP | 2 | Weekdays 5:30 AM | rebuilt by Grok |
 | 4 | Provider briefs + staff tasks | Morning Brief | Elation, RingCentral | KEEP | 2 | Weekdays 6:30 AM (prep 6:12 AM) | mixed (prep: saved prompt; briefs: rebuilt) |
 | 5 | Mid-morning chat brief | Morning Brief | same as #3 | KEEP | 2 | Weekdays 8:50 AM | rebuilt by Grok |
-| 6 | Callback watch | Communications | RingCentral SMS, info@/care@ mail, AI | KEEP | 3 | Daily :15/:45 from 7:15 AM (end cut off) | rebuilt by Grok |
+| 6 | Callback watch | Communications | RingCentral SMS, info@/care@ mail, AI | KEEP | 3 | Daily :15/:45, 7:15 AM–9:45 PM | rebuilt by Grok |
 | 7 | Phone note drafts (all providers) | Communications | RingCentral recordings, AI, Elation pended note | KEEP (pends only) | 3 | Every 30 min, 7:00 AM–8:30 PM | rebuilt by Grok |
-| 8 | After-hours check | Communications | RingCentral SMS, triage rules, AI | KEEP (auto-send ack) | 3 | Weeknights every 15 min from 5:30 PM; weekends every 15 min from 8 AM (ends cut off) | rebuilt by Grok |
+| 8 | After-hours check | Communications | RingCentral SMS, triage rules, AI | KEEP (auto-send ack) | 3 | Weeknights every 15 min 5:30–9 PM, hourly 9 PM–7 AM; weekends every 15 min 8 AM–9 PM, hourly overnight | rebuilt by Grok |
 | 9 | After-hours missed calls to on-call | Communications | RingCentral | RETIRE → merged into #8/#10 | 3 | Was every 10 min, 24/7 (paused) | rebuilt by Grok |
 | 10 | RC alerts (live) | Communications | RingCentral team chat | KEEP | 3 | Weekday daytime + 5 PM (paused) | rebuilt by Grok |
 | 11 | Daily Hint contact sync | Communications | Hint, Beetexting | KEEP (confirm Beetexting still used) | 4 | Weekdays ~7:43 AM | rebuilt by Grok |
@@ -27,11 +27,11 @@ Schedules from Grok landscape report (Nov 29 2026, 7:30 PM ET), all America/New_
 | 19 | Friday weekend on-call handoff (orig) | Weekend Handoff | — | RETIRE (dup #21) | — | Was Fridays 5:01 PM (paused) | rebuilt by Grok |
 | 20 | Open visit notes summary | End of Day | Elation | KEEP | 2 | Weekdays 7:00 AM | rebuilt by Grok |
 | 21 | Friday weekend on-call handoff | End of Day | Elation, ops_items | KEEP | 2 | Fridays 5:01 PM | rebuilt by Grok |
-| 22 | End of Day Report (PDF) | End Of Day Report | ops_items, voicemail | KEEP | 2 | Weekdays, gathers 4:15 PM (send cut off) | rebuilt by Grok |
+| 22 | End of Day Report (PDF) | End Of Day Report | ops_items, voicemail | KEEP | 2 | Weekdays, gathers 4:15 PM, sends ~4:35 PM | rebuilt by Grok |
 | 23 | Weekend ring-order check | On Call | RingCentral write | KEEP (owner approval) | 4 | Thu & Fri 3:33 PM | rebuilt by Grok |
-| 24 | Provider Route sync | Clinic Schedule | Elation, Google Calendar | KEEP | 2 | Every 15 min, Mon–Thu from 6:07 AM (end/Fri cut off); off weekends | rebuilt by Grok |
+| 24 | Provider Route sync | Clinic Schedule | Elation, Google Calendar | KEEP | 2 | Every 15 min, Mon–Thu 6:07 AM–7:52 PM; Fri 6:07 AM–5:22 PM; off weekends | rebuilt by Grok |
 | 25 | Elation fax inbox filing | Fax and Records | Elation, RingCentral fax | KEEP (categorise + pend, provider signs) | 3 | Hourly :33, 8:33 AM–8:33 PM | rebuilt by Grok |
-| 26 | Refill check | Meds and Results | RingCentral SMS, fax, Elation | KEEP (unsigned Rx drafts) | 3 | Weekdays hourly from ~8 AM (partly cut off) | rebuilt by Grok |
+| 26 | Refill check | Meds and Results | RingCentral SMS, fax, Elation | KEEP (unsigned Rx drafts) | 3 | Weekdays hourly ~8 AM–6 PM; weekends 7:52/10:52 AM, 1:52/4:52/7:52 PM | rebuilt by Grok |
 | 27 | Morning Rx drafts refresh | Meds and Results | Elation | KEEP  | 3 | Weekdays 5:06 & 8:06 AM | rebuilt by Grok |
 | 28 | End-of-day open Rx drafts report | Meds and Results | Elation | KEEP | 2 | Weekdays 3:57 PM | rebuilt by Grok |
 | 29 | Client-lab billing tally | LabCorp Bot | LabCorp pricing (EXISTS), Hint | KEEP | 4 | Weekdays ~7:54–8:00 AM | rebuilt by Grok |
