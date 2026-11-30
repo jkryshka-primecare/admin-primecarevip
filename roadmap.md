@@ -1,8 +1,10 @@
 # Roadmap
 
 ## Nov 29 — Grok Bot migration (approved plan: .lovable/plan/grok-bot-migration-*.md)
-- [ ] Phase 0: DEA renewal (~Dec 1) is NOT covered here — no licences are loaded in HR certifications. Owner to send manually now and/or load licences in HR.
-- [ ] Phase 0: owner fixes/notes stale overnight file (last Nov 27) and exports exact Grok run times + prompts + triage protocol text.
+- [x] Phase 0: DEA renewal done by owner Nov 29.
+- [x] Grok run times recorded in docs/ops-migration/routine-inventory.md.
+- [ ] Owner: Grok cut-off times (Callback watch, After-hours check, Refill check, Provider Route sync, End of Day Report), plain-text instructions, triage protocol text, stale overnight file (last Nov 27).
+- [ ] Next build: info@/care@ mail sync (needs owner OK + issue #645), then health check, Operations area, first shadowed briefs.
 - [x] Phase 1 task 4: routine inventory with keep/merge/retire — docs/ops-migration/routine-inventory.md.
 - [x] Phase 1 task 5: 3 RingCentral apps saved as Cloud secrets and verified read-only (all sign in as ext 103). App1 + App3: calls, recordings, messages/fax/voicemail, SMS, team chat (identical scopes). App2: account/extension edit (for weekend ring order).
 - [x] RingCentral secrets already exist in Google Secret Manager since Sep 23 (Grok's): RINGCENTRAL_CLIENT_ID, _CLIENT_SECRET (v3), _JWT_TOKEN, _FROM_NUMBER, _FROM_EXTENSION, _WEBHOOK_VERIFICATION_TOKEN. Reuse by these names; nothing created Nov 29. Using App1.
