@@ -6,6 +6,7 @@
 - [x] Admin → Automations tab lists all routines with full times.
 - [ ] Owner: plain-text instructions, triage protocol text, stale overnight file (last Nov 27).
 - [x] Mail sync #645 built: draft PR #646 (off by default, all 16 checks green). Owner: Workspace admin grant + SA Token Creator + Gmail API, then merge and arm.
+- [ ] Mail sync armed in draft PR #647 (switch + deploy handoff, 76 tests pass). Waits on owner merge + green deploy; then verify first info@/care@ run.
 - [ ] Next build: health check/run log backstop, Operations area, first shadowed briefs.
 - [x] Phase 1 task 4: routine inventory with keep/merge/retire — docs/ops-migration/routine-inventory.md.
 - [x] Phase 1 task 5: 3 RingCentral apps saved as Cloud secrets and verified read-only (all sign in as ext 103). App1 + App3: calls, recordings, messages/fax/voicemail, SMS, team chat (identical scopes). App2: account/extension edit (for weekend ring order).
