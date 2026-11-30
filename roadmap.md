@@ -7,7 +7,7 @@
 - [ ] Owner: plain-text instructions, triage protocol text, stale overnight file (last Nov 27).
 - [x] Mail sync #645 built: draft PR #646 (off by default, all 16 checks green). Owner: Workspace admin grant + SA Token Creator + Gmail API, then merge and arm.
 - [ ] Mail sync armed in draft PR #647 (switch + deploy handoff, 76 tests pass). Waits on owner merge + green deploy; then verify first info@/care@ run.
-- [ ] Next build: health check/run log backstop, Operations area, first shadowed briefs.
+- [ ] Health check: draft PR #649 (Closes #648) awaiting owner review/merge; then Operations area, first shadowed briefs (3-day shadow each).
 - [x] Phase 1 task 4: routine inventory with keep/merge/retire — docs/ops-migration/routine-inventory.md.
 - [x] Phase 1 task 5: 3 RingCentral apps saved as Cloud secrets and verified read-only (all sign in as ext 103). App1 + App3: calls, recordings, messages/fax/voicemail, SMS, team chat (identical scopes). App2: account/extension edit (for weekend ring order).
 - [x] RingCentral secrets already exist in Google Secret Manager since Sep 23 (Grok's): RINGCENTRAL_CLIENT_ID, _CLIENT_SECRET (v3), _JWT_TOKEN, _FROM_NUMBER, _FROM_EXTENSION, _WEBHOOK_VERIFICATION_TOKEN. Reuse by these names; nothing created Nov 29. Using App1.
@@ -17,7 +17,7 @@
 - [x] #640 live; 6-year (2,190-day) lifecycle on ops-recordings/ applied; transcription (#642/#643/#644) live Nov 30, first transcripts pending.
 - [ ] Phase 1 task 6-8: Firestore ops_* layout, rules, sync functions and backstop in prime-care-vip-app-v2 — needs owner-created issue numbers for PRs.
 - [ ] Phase 1 task 9: Operations area in Prime Care OS (after ops_* exists).
-- [ ] Phases 2-6 per plan, each routine shadowed 2 weeks before Grok pause.
+- [ ] Phases 2-6 per plan, each routine shadowed 3 days before Grok pause.
 
 ## Nov 23 — pipeline A code; discovery B revised design
 - [x] Nov23 16:40 UTC: finalize A for owner diff review; B design approved as-is, no pending collection. Investigate paging-truncation loss before B implementation; narrow exact-ID overflow proposal only if real loss is proven. B waits for A merge, then its own issue/branch/PR review. Cynthia remains separate previewed owner-approved bootstrap.
