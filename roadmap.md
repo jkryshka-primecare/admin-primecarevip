@@ -9,7 +9,8 @@
 - [x] Appspot service account granted read on all six RingCentral secrets (Nov 29).
 - [x] Issue #639 created for RingCentral calls/texts → Firestore sync.
 - [x] #639 built (calls, texts, voicemail/fax details + call recordings; fax pages deferred): draft PR #640, head 190c350b, all 15 checks green. Awaiting owner review/merge.
-- [ ] Owner: after merge, apply 365-day lifecycle delete on ops-recordings/ and check first live day volume. Mail info@/care@ next.
+- [x] #640 live; 6-year (2,190-day) lifecycle on ops-recordings/ applied; transcription (#642/#643/#644) live Nov 30, first transcripts pending.
+- [ ] Next build: info@/care@ mail sync + ops run log/backstop (Phase 1 tasks 5,7,8) — needs owner issue number and mail connection approval.
 - [ ] Phase 1 task 6-8: Firestore ops_* layout, rules, sync functions and backstop in prime-care-vip-app-v2 — needs owner-created issue numbers for PRs.
 - [ ] Phase 1 task 9: Operations area in Prime Care OS (after ops_* exists).
 - [ ] Phases 2-6 per plan, each routine shadowed 2 weeks before Grok pause.
