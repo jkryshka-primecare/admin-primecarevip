@@ -65,6 +65,10 @@ const ALLOWED_COLLECTIONS = new Set([
   // Observability for the repair fence work (D-308): queue rows carry patient
   // ids, document ids and storage paths, so same staff-only, logged treatment.
   "artifact_repair_queue",
+  // Ops health (#648): per-routine status and incident records. PHI-free
+  // failure codes only; shown in Admin → Automations.
+  "ops_health",
+  "ops_alerts",
 ]);
 
 

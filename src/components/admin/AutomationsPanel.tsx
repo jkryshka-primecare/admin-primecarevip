@@ -6,6 +6,7 @@ import {
   Automation, AutomationStatus, MigrationStage, firebaseAutomations, grokAutomations, nextRun, onDemandBots,
 } from "@/lib/automations";
 import { cn } from "@/lib/utils";
+import OpsHealthCard from "./OpsHealthCard";
 
 const statusLabel: Record<AutomationStatus, string> = { active: "Active", paused: "Paused", needs_check: "Needs check" };
 const statusClass: Record<AutomationStatus, string> = {
@@ -143,6 +144,8 @@ export default function AutomationsPanel() {
         </div>
         <AutomationTable rows={filtered} now={now} />
       </section>
+
+      <OpsHealthCard />
 
       <section className="rounded-2xl border border-border bg-card shadow-soft">
         <div className="p-4 border-b border-border">
