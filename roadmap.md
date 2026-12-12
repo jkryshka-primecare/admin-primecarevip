@@ -8,7 +8,7 @@
 - [x] Mail sync #645 built: draft PR #646 (off by default, all 16 checks green). Owner: Workspace admin grant + SA Token Creator + Gmail API, then merge and arm.
 - [ ] Mail sync armed in draft PR #647 (switch + deploy handoff, 76 tests pass). Waits on owner merge + green deploy; then verify first info@/care@ run.
 - [x] Dec 2: live health shown in Admin → Automations (reads ops_health). Calls, recordings, transcripts, cleanup OK.
-- [ ] BLOCKED ON OWNER: mail sync failing since Nov 30 (GMAIL_DELEGATION_DENIED, 724 runs) — recheck Workspace domain-wide delegation client ID + gmail.readonly scope.
+- [ ] BLOCKED ON OWNER: mail sync failing since Nov 30 (GMAIL_DELEGATION_DENIED, 3,639 runs as of Dec 12; owner fixing via Chrome agent) — recheck Workspace domain-wide delegation client ID + gmail.readonly scope.
 - [x] Health check: draft PR #649 (Closes #648) awaiting owner review/merge; then Operations area, first shadowed briefs (3-day shadow each).
 - [x] Phase 1 task 4: routine inventory with keep/merge/retire — docs/ops-migration/routine-inventory.md.
 - [x] Phase 1 task 5: 3 RingCentral apps saved as Cloud secrets and verified read-only (all sign in as ext 103). App1 + App3: calls, recordings, messages/fax/voicemail, SMS, team chat (identical scopes). App2: account/extension edit (for weekend ring order).
@@ -17,7 +17,7 @@
 - [x] Issue #639 created for RingCentral calls/texts → Firestore sync.
 - [x] #639 built (calls, texts, voicemail/fax details + call recordings; fax pages deferred): draft PR #640, head 190c350b, all 15 checks green. Awaiting owner review/merge.
 - [x] #640 live; 6-year (2,190-day) lifecycle on ops-recordings/ applied; transcription (#642/#643/#644) live Nov 30, first transcripts pending.
-- [ ] Phase 1 task 6-8: Firestore ops_* layout, rules, sync functions and backstop in prime-care-vip-app-v2 — needs owner-created issue numbers for PRs.
+- [x] Phase 1 task 6-8: ops records foundation (briefs, tasks, approval-gated drafts, backstop) — draft PR #651 (Closes #650), head f93e0cc2, all 18 checks green. Awaiting owner review/merge.
 - [ ] Phase 1 task 9: Operations area in Prime Care OS (after ops_* exists).
 - [ ] Phases 2-6 per plan, each routine shadowed 3 days before Grok pause.
 
