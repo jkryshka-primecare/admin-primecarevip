@@ -12,4 +12,4 @@ No-network checks: node --test --test-concurrency=2 functions/test/unit/ops-reco
 
 Draft PR: https://github.com/primecarevip/prime-care-vip-app-v2/pull/661
 Head: 291b15a6b72066cea3210044e2ceadea920ab4a5
-82/82 local no-network regression tests pass; independent review clean. CI pending at opening.
+82/82 local no-network regression tests pass; independent review clean. All 18 GitHub workflows passed on the exact head; ops-records-gate 49063776778 includes real Firestore rules tests and claim-hydration-gate 49063776596 includes real Auth + Firestore tests.
