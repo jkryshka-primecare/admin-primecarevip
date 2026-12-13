@@ -19,6 +19,7 @@
 - [x] #640 live; 6-year (2,190-day) lifecycle on ops-recordings/ applied; transcription (#642/#643/#644) live Nov 30, first transcripts pending.
 - [x] Phase 1 task 6-8: ops records foundation merged as #651 (Dec 12).
 - [ ] Routine 1 morning brief (#656): step 1 refill queue #657 merged (off until ELATION_QUEUES_ENABLED); step 2 5:00 AM brief + info@-only trial email = draft PR #658 (off until MORNING_BRIEF_ENABLED). Next: arm both, faxes, provider/Shayna emails, mid-morning update, RingCentral DMs as drafts.
+- [ ] Morning brief step 3 (#656): provider-only briefs requested; blocked until #658 merges (GitHub checked Dec 13: open/unmerged). Then new branch off current main, draft PR, fake-data tests; no merge/deploy/flags on.
 - [x] Phase 1 task 9 (#653 + lockfile #655 merged; owner to confirm tab live): Operations area (#652): Admin → Operations tab + ops-records function built here; portal opsBridge in draft PR #653. Goes live after owner merges/deploys #653.
 - [ ] Phases 2-6 per plan, each routine shadowed 3 days before Grok pause.
 
