@@ -6,9 +6,9 @@
 - [x] Admin → Automations tab lists all routines with full times.
 - [ ] Owner: plain-text instructions, triage protocol text, stale overnight file (last Nov 27).
 - [x] Mail sync #645 built: draft PR #646 (off by default, all 16 checks green). Owner: Workspace admin grant + SA Token Creator + Gmail API, then merge and arm.
-- [ ] Mail sync armed in draft PR #647 (switch + deploy handoff, 76 tests pass). Waits on owner merge + green deploy; then verify first info@/care@ run.
+- [x] Mail sync armed in draft PR #647 (switch + deploy handoff, 76 tests pass). Waits on owner merge + green deploy; then verify first info@/care@ run.
 - [x] Dec 2: live health shown in Admin → Automations (reads ops_health). Calls, recordings, transcripts, cleanup OK.
-- [ ] BLOCKED ON OWNER: mail sync failing since Nov 30 (GMAIL_DELEGATION_DENIED, 3,639 runs as of Dec 12; owner fixing via Chrome agent) — recheck Workspace domain-wide delegation client ID + gmail.readonly scope.
+- [x] (Fixed Dec 13: compute SA delegation + care@ read via info@, #654 merged) mail sync failing since Nov 30 (GMAIL_DELEGATION_DENIED, 3,639 runs as of Dec 12; owner fixing via Chrome agent) — recheck Workspace domain-wide delegation client ID + gmail.readonly scope.
 - [x] Health check: draft PR #649 (Closes #648) awaiting owner review/merge; then Operations area, first shadowed briefs (3-day shadow each).
 - [x] Phase 1 task 4: routine inventory with keep/merge/retire — docs/ops-migration/routine-inventory.md.
 - [x] Phase 1 task 5: 3 RingCentral apps saved as Cloud secrets and verified read-only (all sign in as ext 103). App1 + App3: calls, recordings, messages/fax/voicemail, SMS, team chat (identical scopes). App2: account/extension edit (for weekend ring order).
@@ -18,7 +18,7 @@
 - [x] #639 built (calls, texts, voicemail/fax details + call recordings; fax pages deferred): draft PR #640, head 190c350b, all 15 checks green. Awaiting owner review/merge.
 - [x] #640 live; 6-year (2,190-day) lifecycle on ops-recordings/ applied; transcription (#642/#643/#644) live Nov 30, first transcripts pending.
 - [x] Phase 1 task 6-8: ops records foundation merged as #651 (Dec 12).
-- [ ] Phase 1 task 9: Operations area (#652): Admin → Operations tab + ops-records function built here; portal opsBridge in draft PR #653. Goes live after owner merges/deploys #653.
+- [x] Phase 1 task 9 (#653 + lockfile #655 merged; owner to confirm tab live): Operations area (#652): Admin → Operations tab + ops-records function built here; portal opsBridge in draft PR #653. Goes live after owner merges/deploys #653.
 - [ ] Phases 2-6 per plan, each routine shadowed 3 days before Grok pause.
 
 ## Nov 23 — pipeline A code; discovery B revised design
