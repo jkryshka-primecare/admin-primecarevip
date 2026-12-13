@@ -18,9 +18,9 @@
 - [x] #639 built (calls, texts, voicemail/fax details + call recordings; fax pages deferred): draft PR #640, head 190c350b, all 15 checks green. Awaiting owner review/merge.
 - [x] #640 live; 6-year (2,190-day) lifecycle on ops-recordings/ applied; transcription (#642/#643/#644) live Nov 30, first transcripts pending.
 - [x] Phase 1 task 6-8: ops records foundation merged as #651 (Dec 12).
-- [ ] Routine 1 morning brief (#656): step 1 refill queue #657 merged (off until ELATION_QUEUES_ENABLED); step 2 5:00 AM brief + info@-only trial email = draft PR #658 (off until MORNING_BRIEF_ENABLED). Next: arm both, faxes, provider/Shayna emails, mid-morning update, RingCentral DMs as drafts.
+- [ ] Routine 1 morning brief (#656): step 1 refill queue #657 merged (off until ELATION_QUEUES_ENABLED); step 2 #658 merged and production deployment succeeded (off until MORNING_BRIEF_ENABLED). Next: arm both, faxes, provider/Shayna emails, mid-morning update, RingCentral DMs as drafts.
 - [x] PR #658 revision pushed: head 3f3bdbd4, rebased on main including #659; full chart names without subjects/medications, observed-federal-holiday recaps, bounded report size, fixed info@ recipient and send timeout. 43/43 no-network tests pass; all 18 GitHub workflows green on the exact head. No merge/deploy/flags.
-- [ ] Morning brief step 3 (#656): draft PR #660, head a335593c, new branch off merged #658 main. Elation roster-only recipients, chart-PCP filtering, atomic daily claim/audit, isolated sends and immutable winning history. 61/61 no-network tests pass; awaiting GitHub workflows. No merge/deploy/flags/live sends.
+- [x] Morning brief step 3 (#656): draft PR #660, head a335593c, new branch off merged #658 main. Elation roster-only recipients, chart-PCP filtering, atomic daily claim/audit, isolated sends and immutable winning history. 61/61 no-network tests and all 18 GitHub workflows pass on the exact head; owner review/merge/activation pending. No merge/deploy/flags/live sends.
 - [x] Phase 1 task 9 (#653 + lockfile #655 merged; owner to confirm tab live): Operations area (#652): Admin → Operations tab + ops-records function built here; portal opsBridge in draft PR #653. Goes live after owner merges/deploys #653.
 - [ ] Phases 2-6 per plan, each routine shadowed 3 days before Grok pause.
 

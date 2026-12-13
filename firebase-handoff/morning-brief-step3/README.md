@@ -13,4 +13,6 @@ Test with `node --test firebase-handoff/morning-brief-step3/functions/test/unit/
 - Draft PR: https://github.com/primecarevip/prime-care-vip-app-v2/pull/660
 - Head: `a335593cb5f9687c425a779c5e7a26bdfbc236a9`, one ahead/zero behind base main. Exact remote file bytes read back and compared. Eight-file PR scope; no env/config/deploy-production.yml/rules/dependencies changed. Historical D-427 and earlier log entries preserved; D-428 appended in the owning PR.
 - 61/61 no-network ops regression tests pass (18 new provider tests, 18 existing brief tests). Independent review identified deterministic brief overwrite; fixed with unique winning attempt history and a race/repeat regression using the real writer.
-- GitHub workflows are running on this exact head. No live delivery exercised, no merge, deploy or flags changed.
+- All 18 GitHub workflows passed on this exact head, including ops-records-gate https://github.com/primecarevip/prime-care-vip-app-v2/actions/runs/49061292300 (no-network tests and Firestore rules emulator). No live delivery exercised, no merge, deploy or flags changed.
+
+Earlier #658 deployment also completed successfully: https://github.com/primecarevip/prime-care-vip-app-v2/actions/runs/49060344057. This draft has not been merged/deployed and no sending flag was enabled.
