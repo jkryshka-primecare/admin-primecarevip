@@ -12,5 +12,5 @@ Full Elation-chart names and chart IDs appear only in the email/brief for existi
 
 - Portal head: `3f3bdbd477347f13d6453670ea040cf27107b5f6`. One commit ahead, zero behind main `eab61a97019cdee1f33bb60890d11b02bd7ddca6` (merged #659). Same branch, PR remains open/unmerged. Remote file bytes were read back and compared with this revision. Historical decision log prefix preserved.
 - 43/43 no-network ops unit/regression tests pass, including 18 morning-brief tests. Independent review found large-recap overflow; fixed with per-section character budgets and validated using the actual brief writer.
-- GitHub workflow checks are running on this exact head. No live send, merge, deployment or flag change occurred.
+- All 18 GitHub workflows passed on this exact head, including ops-records-gate [49059763352](https://github.com/primecarevip/prime-care-vip-app-v2/actions/runs/49059763352) (no-network guards and real Firestore rules on emulator). No live send, merge, deployment or flag change occurred.
 - Only the five requested revision files changed beyond the rebased original step 2. The existing entrypoint, health registry and ops-records gate edits remain. deploy-production.yml and firestore.rules are not changed in the PR.
