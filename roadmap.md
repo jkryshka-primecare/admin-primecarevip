@@ -18,6 +18,7 @@
 - [x] #639 built (calls, texts, voicemail/fax details + call recordings; fax pages deferred): draft PR #640, head 190c350b, all 15 checks green. Awaiting owner review/merge.
 - [x] #640 live; 6-year (2,190-day) lifecycle on ops-recordings/ applied; transcription (#642/#643/#644) live Nov 30, first transcripts pending.
 - [x] Phase 1 task 6-8: ops records foundation merged as #651 (Dec 12).
+- [ ] Routine 1 morning brief (#656): step 1 Elation refill queue every 20 min = draft PR #657 (off until ELATION_QUEUES_ENABLED). Next: faxes, daily briefs, info@-only trial emails (needs send permission on info@), RingCentral DMs saved as drafts.
 - [x] Phase 1 task 9 (#653 + lockfile #655 merged; owner to confirm tab live): Operations area (#652): Admin → Operations tab + ops-records function built here; portal opsBridge in draft PR #653. Goes live after owner merges/deploys #653.
 - [ ] Phases 2-6 per plan, each routine shadowed 3 days before Grok pause.
 
