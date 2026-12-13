@@ -18,7 +18,7 @@
 - [x] #639 built (calls, texts, voicemail/fax details + call recordings; fax pages deferred): draft PR #640, head 190c350b, all 15 checks green. Awaiting owner review/merge.
 - [x] #640 live; 6-year (2,190-day) lifecycle on ops-recordings/ applied; transcription (#642/#643/#644) live Nov 30, first transcripts pending.
 - [x] Phase 1 task 6-8: ops records foundation merged as #651 (Dec 12).
-- [ ] Phase 1 task 9: Operations area in Prime Care OS (after ops_* exists).
+- [ ] Phase 1 task 9: Operations area (#652): Admin → Operations tab + ops-records function built here; portal opsBridge in draft PR #653. Goes live after owner merges/deploys #653.
 - [ ] Phases 2-6 per plan, each routine shadowed 3 days before Grok pause.
 
 ## Nov 23 — pipeline A code; discovery B revised design
