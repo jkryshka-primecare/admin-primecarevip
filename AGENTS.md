@@ -25,4 +25,4 @@
 - Portal ops records (ops_briefs/tasks/drafts/backstop) are never client-readable; admin reads go through the audited `opsReadRecords` callable writing content-free `ops_audit_log` entries, and a future Prime Care OS bridge path must log equivalently. Why: they may hold member free text and HIPAA requires read auditing.
 - The Admin → Operations tab reads and changes portal ops records only through the `ops-records` function, which checks admin/super_admin and calls the portal's audited `opsBridge`. Why: Prime Care OS keeps read-only Google access and every ops read/change must be audited.
 
-- Morning-brief revisions are mirrored under firebase-handoff/morning-brief-658 for review and fake-data tests only; the portal feature branch owns the release, so never import this mirror into the admin app.
+- Morning-brief revisions live under firebase-handoff as review-only mirrors with fake-data tests; the owning portal feature branch controls releases, so never import these mirrors into the admin app.
