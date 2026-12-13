@@ -20,7 +20,8 @@
 - [x] Phase 1 task 6-8: ops records foundation merged as #651 (Dec 12).
 - [ ] Routine 1 morning brief (#656): step 1 refill queue #657 merged (off until ELATION_QUEUES_ENABLED); step 2 #658 merged and production deployment succeeded (off until MORNING_BRIEF_ENABLED). Next: arm both, faxes, provider/Shayna emails, mid-morning update, RingCentral DMs as drafts.
 - [x] PR #658 revision pushed: head 3f3bdbd4, rebased on main including #659; full chart names without subjects/medications, observed-federal-holiday recaps, bounded report size, fixed info@ recipient and send timeout. 43/43 no-network tests pass; all 18 GitHub workflows green on the exact head. No merge/deploy/flags.
-- [x] Morning brief step 3 (#656): draft PR #660, head a335593c, new branch off merged #658 main. Elation roster-only recipients, chart-PCP filtering, atomic daily claim/audit, isolated sends and immutable winning history. 61/61 no-network tests and all 18 GitHub workflows pass on the exact head; owner review/merge/activation pending. No merge/deploy/flags/live sends.
+- [x] Morning brief step 3 (#656): #660 merged; current portal main verified as f99b7b0346e510ac97547c6338f4d50d39565402. Owner reports successful deployment; no activation authorized.
+- [ ] Morning brief step 4 readiness PR: held at required secret-access verification. Live metadata confirms both jobs use the compute runtime account; Elation secret IAM and project IAM reads returned 403. Needs owner-provided permission evidence for secretmanager.versions.access on ELATION_CLIENT_ID and ELATION_CLIENT_SECRET; no IAM changes, branch, PR, flag changes or sends performed.
 - [x] Phase 1 task 9 (#653 + lockfile #655 merged; owner to confirm tab live): Operations area (#652): Admin → Operations tab + ops-records function built here; portal opsBridge in draft PR #653. Goes live after owner merges/deploys #653.
 - [ ] Phases 2-6 per plan, each routine shadowed 3 days before Grok pause.
 
